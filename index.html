@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#087e9b">
+  <meta name="description" content="Patient information assistant for the X-Ray Department, District General Hospital, Nawalapitiya.">
+  <title>X-Ray Department Patient Assistant | DGH Nawalapitiya</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">✚</div>
+    <div><div class="brand-title" data-i18n="brand">X-Ray Department Patient Assistant</div><div class="online"><span></span><span data-i18n="online">Online · Here to help with your visit</span></div></div>
+  </div>
+  <div class="header-actions">
+    <label class="sr-only" for="language">Language</label>
+    <select id="language" aria-label="Choose language"><option value="en">English</option><option value="si">සිංහල</option></select>
+    <a class="icon-button whatsapp" id="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+    <button class="icon-button" id="reset" aria-label="Start a new chat" title="Start a new chat">↻</button>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="intro">
+    <div class="eyebrow" data-i18n="eyebrow">PATIENT INFORMATION SERVICE</div>
+    <h1 data-i18n="welcomeTitle">Welcome to the X-Ray Department</h1>
+    <p data-i18n="welcomeText">Get clear information about preparing for your examination, radiation safety and what to expect during your visit.</p>
+    <div class="hospital-line"><span>✚</span> District General Hospital, Nawalapitiya</div>
+  </section>
+
+  <section class="chat-card" aria-label="Patient assistant chat">
+    <div class="chat-heading"><div class="bot-avatar">✚</div><div><strong data-i18n="chatTitle">How can we help you?</strong><small data-i18n="chatSub">Ask a question or choose a topic below.</small></div><span class="secure-label">● <span data-i18n="generalInfo">General information</span></span></div>
+    <div id="messages" class="messages" aria-live="polite">
+      <article class="message assistant"><div class="bubble"><strong data-i18n="hello">Hello! Welcome to our X-Ray Department.</strong><p data-i18n="helloText">I can help with general information before, during and after your examination. Please do not share your NIC number or other private medical details here.</p></div></article>
+    </div>
+    <div class="suggestions-label" data-i18n="commonQuestions">COMMON QUESTIONS</div>
+    <div id="quickQuestions" class="quick-questions">
+      <button data-question="prepare">How do I prepare?</button><button data-question="safety">Is X-ray radiation safe?</button><button data-question="duration">How long does it take?</button><button data-question="pregnancy">What if I am pregnant?</button><button data-question="ct">CT scan preparation</button><button data-question="results">When will I get my report?</button>
+    </div>
+    <form id="chatForm" class="composer">
+      <label class="sr-only" for="question">Type your question</label>
+      <textarea id="question" rows="1" maxlength="1200" placeholder="Type your question here..." required></textarea>
+      <button class="send-button" type="submit" aria-label="Send message">➤</button>
+    </form>
+    <div class="disclaimer" data-i18n="disclaimer">This assistant provides general patient information, not diagnosis or emergency care. Follow instructions from your doctor and hospital staff.</div>
+  </section>
+
+  <section class="topics">
+    <div class="section-heading"><div><div class="eyebrow" data-i18n="explore">EXPLORE</div><h2 data-i18n="topicsTitle">Examination guides</h2></div><span class="section-note" data-i18n="topicsNote">Select a guide for more information</span></div>
+    <div class="topic-grid">
+      <button class="topic" data-question="prepare"><span class="topic-icon">▣</span><strong data-i18n="xrayGuide">General X-ray</strong><small data-i18n="xrayDesc">Clothing, jewellery and preparation</small></button>
+      <button class="topic" data-question="ct"><span class="topic-icon">◉</span><strong data-i18n="ctGuide">CT scan</strong><small data-i18n="ctDesc">Contrast and scan preparation</small></button>
+      <button class="topic" data-question="mammography"><span class="topic-icon">♡</span><strong data-i18n="mammoGuide">Mammography</strong><small data-i18n="mammoDesc">What to expect at your visit</small></button>
+      <button class="topic" data-question="carm"><span class="topic-icon">⌁</span><strong data-i18n="carmGuide">C-arm</strong><small data-i18n="carmDesc">Information for theatre patients</small></button>
+      <button class="topic" data-question="safety"><span class="topic-icon">⬡</span><strong data-i18n="safetyGuide">Radiation safety</strong><small data-i18n="safetyDesc">Keeping exposure as low as practical</small></button>
+      <button class="topic" data-question="pregnancy"><span class="topic-icon">＋</span><strong data-i18n="pregGuide">Pregnancy & X-ray</strong><small data-i18n="pregDesc">Tell staff before the examination</small></button>
+    </div>
+  </section>
+
+  <section class="contact-card">
+    <div><div class="eyebrow" data-i18n="needHelp">NEED MORE HELP?</div><h2 data-i18n="contactTitle">Please speak to our department staff</h2><p data-i18n="contactText">For examination-specific instructions, appointment details or urgent concerns, contact the hospital through its official channels or speak to a member of staff.</p></div>
+    <a class="contact-button" id="contactButton" href="#" target="_blank" rel="noopener" data-i18n="whatsappUs">WhatsApp department</a>
+  </section>
+</main>
+<footer><span>© <span id="year"></span> District General Hospital, Nawalapitiya · X-Ray Department</span><a href="/admin.html">Content manager</a></footer>
+<script src="/app.js"></script>
+</body></html>
