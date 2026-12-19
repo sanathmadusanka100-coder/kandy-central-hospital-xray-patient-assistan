@@ -1,4 +1,4 @@
-# DGH Nawalapitiya — X-Ray Department Patient Assistant
+#      Kndy central hospital X-Ray Department Patient Assistant
 
 A bilingual (English/Sinhala), mobile-friendly patient information website with examination guides and an optional AI chat endpoint.
 
